@@ -1,0 +1,18 @@
+# Compiled executable
+CertificateGenerator.exe
+
+# Object files
+*.o
+*.obj
+
+# Database credentials and local environment files
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.log
+
+# VS Code temporary files
+.vscode/ipch/
